@@ -8,7 +8,7 @@ import dns.resolver
 import socket
 
 user = "username" # Your NFSN username (not the one used to ssh into your site)
-api_key = "API_KEY" # API key (contact NFSN support for one - it's a free request)
+api_key = "API_KEY" # API key (NFSN member interface: Profile tab, Actions, Manage API Key)
 domain = "example.com" # Your NFS-hosted domain
 subdomain = "" # The subdomain you're setting up for dynamic DNS, leave empty if root.
 dns_serv = "ns.phx3.nearlyfreespeech.net"
